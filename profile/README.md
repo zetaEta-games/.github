@@ -35,11 +35,11 @@ We believe in **modular architecture**. Whether it is a game system or a softwar
 ---
 
 ## 📫 Connect with Us
-- **GitHub:** [Erebos-Games](https://github.com/Ereb0s-Games)
-- **Website:** [Team Website](http://ereb0s-games.github.io/Team-Website)
+- **GitHub:** [zetaEta-Games](https://github.com/zetaEta-Games)
+- **Website:** [Team Website](http://zetaEta-games.github.io/Team-Website)
 - **Email:** [murchiedaniel71@gmail.com](mailto:murchiedaniel71@gmail.com)
 
 ---
 *Built with passion in Springfield, Ohio.*
 <br>
-![Static Badge](https://img.shields.io/badge/Erebos-Games-yellow?style=for-the-badge&logo=godot-engine&logoColor=%23ff9900&labelColor=%23997500)
+![Static Badge](https://img.shields.io/badge/zetaEta-Games-yellow?style=for-the-badge&logo=godot-engine&logoColor=%7300ff&labelColor=%23997500)
