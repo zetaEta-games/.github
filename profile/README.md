@@ -7,16 +7,10 @@ Welcome to the official GitHub organization for **Erebos Games**. We are a small
 
 ## 🚀 Active Projects
 
-### 🎮 [Godot Game (In Development)](https://github.com/ereb0s-games/godot-game)
-A momentum-based multiplayer project built in the **Godot Engine**. 
-- **Features:** Advanced movement mechanics (wall-jumping), fluid sword combat, and a custom level editor.
-- **Tech:** GDScript, GDShader, Docker (for dedicated server hosting).
-- **Goal:** To create a highly moddable, "plug and play" competitive environment.
-
-### 🌐 [Team Website](https://github.com/ereb0s-games/Team-Website)
+### 🌐 [Team Website](https://github.com/zetaEta-games/Team-Website)
 The central hub for our team’s portfolio and project updates.
 - **Built with:** Clean, minimalist HTML/CSS.
-- **Access:** [Visit the Live Site](http://ereb0s-games.github.io/Team-Website)
+- **Access:** [Visit the Live Site](http://zetaEta-games.github.io/Team-Website)
 
 ---
 
