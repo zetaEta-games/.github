@@ -1,6 +1,5 @@
 
-# Erebos Games 🌌
-> "Sculpt nothing into something, something worth suffering for."
+# zetaEta Games 🌌
 
 Welcome to the official GitHub organization for **Erebos Games**. We are a small collective focused on building streamlined, high-performance gaming experiences and modular software solutions.
 
