@@ -36,4 +36,4 @@ We believe in **modular architecture**. Whether it is a game system or a softwar
 ---
 *Built with passion in Springfield, Ohio.*
 <br>
-![Static Badge](https://img.shields.io/badge/zetaEta-Games-yellow?style=for-the-badge&logo=godot-engine&logoColor=%7300ff&labelColor=%23997500)
+![Static Badge](https://img.shields.io/badge/Games-zetaEta?style=for-the-badge&logo=godotengine&logoColor=%237300ff&label=zetaEta&labelColor=%23ff0000&color=%237300ff)
